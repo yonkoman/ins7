@@ -5,16 +5,23 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>내 몸 상태, AI로 확인해보세요 | AI 건강체크 무료 체험</title>
 
-<!-- ============================================================
-  META PIXEL 설치 위치
-  아래 스크립트에 실제 Pixel ID를 넣어주세요.
-  <script>
-    !function(f,b,e,v,n,t,s){...}(window, document,'script',
-    'https://connect.facebook.net/en_US/fbevents.js');
-    fbq('init', 'YOUR_PIXEL_ID');
-    fbq('track', 'PageView');
+<!-- Meta Pixel Code -->
+<script>
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window, document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '1349793400575786');
+  fbq('track', 'PageView');
   </script>
-============================================================= -->
+  <noscript><img height="1" width="1" style="display:none"
+  src="https://www.facebook.com/tr?id=1349793400575786&ev=PageView&noscript=1"
+  /></noscript>
+  <!-- End Meta Pixel Code -->
 
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" as="style" crossorigin
@@ -737,7 +744,7 @@
       document.getElementById('success-view').style.display = 'block';
 
       // Meta Pixel Lead 이벤트 (Pixel 설치 후 주석 해제)
-      // if (typeof fbq === 'function') fbq('track', 'Lead');
+       if (typeof fbq === 'function') fbq('track', 'Lead');
 
     } catch (err) {
       errorEl.textContent = '신청 중 오류가 발생했어요. 다시 시도해주세요.';
